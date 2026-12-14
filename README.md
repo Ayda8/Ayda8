@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" width="1200" alt="Aida Kabiri, Software Engineer and AI Engineering. Building AI agents that help people live more independently.">
+  <img src="assets/voice-ribbon.svg" width="1200" alt="Aida Kabiri — Java backends and AI for accessibility. A rose and lilac silk ribbon turns into a sound wave.">
 </div>
 
 <div align="center">
@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Java-21-0EA5E9?style=flat-square&logo=openjdk&logoColor=white&labelColor=4F46E5" alt="Java 21" />
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
 ## 👩‍💻 About me
 
@@ -43,17 +43,21 @@ to the agent is measured with evals before it ships.
 
 > `An LLM may talk. Only tested code decides.`
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
 ## 🚀 Projects
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="58%" valign="top">
+      <img src="assets/inclusive-life-feature.svg" width="512" alt="Inclusive Life. In development. A local Persian voice prototype. The speaker confirms the words before playback. Record, review, play.">
+    </td>
+    <td width="42%" valign="top">
       <h3>🛡️ <a href="https://github.com/Ayda8/headerguard">headerguard</a></h3>
       <p>Grades any website's HTTP security (HSTS, CSP, cookies, TLS, certificate expiry, CORS) from A to F, with the exact fix for every finding. Its CORS probe catches the classic "any site can read your users' data" misconfiguration. Runs as a CLI, a non-root Docker image, or a GitHub Action that blocks insecure deploys. Zero runtime dependencies, 49 tests.</p>
       <p><code>Java 21</code> <code>java.net.http</code> <code>TLS</code> <code>Docker</code> <code>GitHub Actions</code> <code>JUnit 5</code></p>
-      <a href="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml"><img src="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml/badge.svg" alt="headerguard CI status"></a>
+      <a href="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml"><img src="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml/badge.svg" alt="headerguard CI status"></a><br>
+      <a href="https://github.com/Ayda8/headerguard#readme"><b>View code &amp; CLI output ↗</b></a>
     </td>
   </tr>
   <tr>
@@ -83,7 +87,7 @@ to the agent is measured with evals before it ships.
   </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
 ## 🧰 Tech stack
 
@@ -103,7 +107,7 @@ to the agent is measured with evals before it ships.
   <p><b>Build &amp; workflow:</b> Maven · Docker · GitHub Actions · GitLab CI · Kubernetes · Linux · Git · IntelliJ IDEA</p>
 </details>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub stats
 
@@ -141,7 +145,7 @@ to the agent is measured with evals before it ships.
   </picture>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
 ## 🏅 Competitions
 
@@ -156,7 +160,7 @@ to the agent is measured with evals before it ships.
 > Docker, CI pipelines, Kubernetes and Prometheus / Grafana, under a clock.<br>
 > It taught me that code isn't done until it runs somewhere other than my laptop.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
 ## 🧭 How I work
 
@@ -164,7 +168,7 @@ to the agent is measured with evals before it ships.
 > **Measure before you tune.** Evals first, then prompts, then models.<br>
 > **Write the decision down.** Every important choice gets an ADR, so future me knows *why*.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
 ## 🤝 Work with me
 
@@ -193,7 +197,7 @@ to the agent is measured with evals before it ships.
 
 <p align="center"><b>Have a project or a role in mind?</b> Message me on LinkedIn or by email, usually answered within a day.</p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
 ## 📫 Get in touch
 
