@@ -206,26 +206,30 @@ to the agent is measured with evals before it ships.
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
-## 🎨 Off the keyboard
+## `$ cat ~/.config/off-keyboard`
 
-<details>
-  <summary><b>Art &amp; design</b></summary>
-  <p>Lumina started as a gift for a painter in my family. It became a little online gallery for their work.</p>
+<details open>
+  <summary>🎨 <b><code>art-and-design/</code></b></summary>
+  <ul>
+    <li><b>Lumina.</b> A little online gallery I built as a gift for a painter in my family.</li>
+  </ul>
 </details>
 
 <details>
-  <summary><b>Designing for accessibility</b></summary>
-  <p>With Inclusive Life, I’m exploring how voice tools can help people be understood without taking control away from them.</p>
+  <summary>🎙️ <b><code>accessibility/</code></b></summary>
+  <ul>
+    <li><b>Inclusive Life.</b> I’m exploring how voice tools can help people be understood without taking control away from them.</li>
+  </ul>
 </details>
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
-## 📫 Get in touch
+## `$ ssh aida@studio`
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/aida-kabiri-25367536a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:aydakabiri71@gmail.com"><img src="https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Ayda8"><img src="https://img.shields.io/badge/GitHub-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/aida-kabiri-25367536a/"><img src="https://img.shields.io/badge/LINKEDIN-2A1935?style=flat-square&amp;logoColor=F0AFD6" alt="LinkedIn" /></a>
+  <a href="mailto:aydakabiri71@gmail.com"><img src="https://img.shields.io/badge/EMAIL-2A1935?style=flat-square&amp;logo=gmail&amp;logoColor=F0AFD6" alt="Email" /></a>
+  <a href="https://github.com/Ayda8"><img src="https://img.shields.io/badge/GITHUB-2A1935?style=flat-square&amp;logo=github&amp;logoColor=C8B0FF" alt="GitHub" /></a>
 </div>
 
 <br>
@@ -233,12 +237,12 @@ to the agent is measured with evals before it ships.
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="50%"><a href="https://www.linkedin.com/in/aida-kabiri-25367536a/"><b>🎀 Let’s talk ↗</b></a><br>Java, AI for accessibility,<br>or a remote collaboration.</td>
-      <td align="center" width="50%"><a href="https://github.com/Ayda8/headerguard#readme"><b>⌨️ Read the code ↗</b></a><br>Start with <code>headerguard</code>,<br>my public Java CLI.</td>
+      <td align="center" width="50%"><a href="https://www.linkedin.com/in/aida-kabiri-25367536a/"><b>🎀 OPEN A CONVERSATION ↗</b></a><br>Talk Java, accessible AI,<br>or a remote collaboration.</td>
+      <td align="center" width="50%"><a href="https://github.com/Ayda8/headerguard#readme"><b>💜 EXPLORE THE SOURCE ↗</b></a><br>Start with <code>headerguard</code>,<br>my public Java CLI.</td>
     </tr>
   </table>
 </div>
 
-<div align="center">
-  <sub><code>System.out.println("Thanks for stopping by ☕");</code></sub>
-</div>
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
+
+<p align="center"><sub><code>session closed · thanks for stopping by ☕</code></sub></p>
