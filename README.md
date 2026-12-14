@@ -195,6 +195,8 @@ to the agent is measured with evals before it ships.
   </tr>
 </table>
 
+<p align="center"><b>🌍 Open to remote roles and project collaborations.</b></p>
+
 <p align="center"><b>Have a project or a role in mind?</b> Message me on LinkedIn or by email, usually answered within a day.</p>
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
