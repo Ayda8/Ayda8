@@ -133,12 +133,15 @@ to the agent is measured with evals before it ships.
 ### 📈 Activity
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ayda8&amp;bg_color=F3EEFF&amp;color=334155&amp;line=4F46E5&amp;point=EC4899&amp;area=true&amp;area_color=C7D2FE&amp;hide_border=false&amp;radius=12&amp;custom_title=Contributions%20over%20time" alt="Contribution activity graph">
+  <p><code>$ ./contributions --activity</code></p>
+  <img width="95%" src="assets/weekly-contributions.svg" alt="Weekly GitHub contributions, December 2025 to December 2026: 19 contributions">
+  <p><sub>Dated snapshot from the GitHub contribution calendar.</sub></p>
 </div>
 
 ### 🐍 Contribution snake
 
 <div align="center">
+  <p><code>$ ./contributions --snake</code></p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayda8/Ayda8/output/github-snake-dark.svg">
     <img width="95%" src="https://raw.githubusercontent.com/Ayda8/Ayda8/output/github-snake.svg" alt="Animated snake eating my contribution graph">
@@ -150,6 +153,8 @@ to the agent is measured with evals before it ships.
 ## 🏅 Competitions
 
 <div align="center">
+
+<code>$ history | grep contest</code>
 
 | Competition | Track | Result |
 |:---|:---|:---:|
@@ -201,6 +206,20 @@ to the agent is measured with evals before it ships.
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
+## 🎨 Off the keyboard
+
+<details>
+  <summary><b>Art &amp; design</b></summary>
+  <p>Lumina started as a gift for a painter in my family. It became a little online gallery for their work.</p>
+</details>
+
+<details>
+  <summary><b>Designing for accessibility</b></summary>
+  <p>With Inclusive Life, I’m exploring how voice tools can help people be understood without taking control away from them.</p>
+</details>
+
+<img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
+
 ## 📫 Get in touch
 
 <div align="center">
@@ -214,8 +233,8 @@ to the agent is measured with evals before it ships.
 <div align="center">
   <table>
     <tr>
-      <td align="center"><b>☕ Let's talk</b><br>Java, Spring AI, evals,<br>or tech that helps people live independently.</td>
-      <td align="center"><b>📄 Read the code</b><br>Start with the Caregiver Agent<br>and its decision records.</td>
+      <td align="center" width="50%"><a href="https://www.linkedin.com/in/aida-kabiri-25367536a/"><b>🎀 Let’s talk ↗</b></a><br>Java, AI for accessibility,<br>or a remote collaboration.</td>
+      <td align="center" width="50%"><a href="https://github.com/Ayda8/headerguard#readme"><b>⌨️ Read the code ↗</b></a><br>Start with <code>headerguard</code>,<br>my public Java CLI.</td>
     </tr>
   </table>
 </div>
