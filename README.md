@@ -39,7 +39,7 @@ decides anything safety-critical.** Those decisions live in plain, tested Java c
 to the agent is measured with evals before it ships.
 
 <div align="center">
-  <img src="assets/identity-terminal.png" width="100%" alt="A pastel terminal running neofetch: ASCII art of a coffee cup tied with a ribbon bow under a heart of steam, next to domain tags Java, AI, Security, Network, DevOps and facts: Software Engineer, full-stack Java, Spring Boot, Spring AI, Spring Security, Linux networking, Docker, Kubernetes, Oracle, PostgreSQL, React. Status: open to freelance projects, collaborations and remote roles.">
+  <img src="assets/identity-terminal-v2.svg" width="100%" alt="Aida Kabiri — Software Engineer and Full-Stack Java Developer. Java, Spring Boot, Java EE, React, JavaScript, JSF, Oracle, SQL, PL/SQL, Python and machine learning. Research: AI engineering, IoT and assistive technology.">
 </div>
 
 > `An LLM may talk. Only tested code decides.`
