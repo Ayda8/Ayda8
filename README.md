@@ -16,6 +16,10 @@
 
 ## 👩‍💻 About me
 
+**Software Engineer | Full-Stack Java Developer | AI & Machine Learning Enthusiast**
+
+*Building reliable software, intelligent systems, and accessible technology.*
+
 ```java
 var aida = new Developer(
     "Aida Kabiri",                                   // name
@@ -89,23 +93,23 @@ to the agent is measured with evals before it ships.
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
-## 🧰 Tech stack
+## Engineering Toolkit
 
 <div align="center">
-  <img src="assets/toolkit/languages.svg" width="410" alt="Languages: Java, SQL, JavaScript, Python, HTML / CSS, Bash">
-  <img src="assets/toolkit/frameworks.svg" width="410" alt="Frameworks: Spring Boot, Spring AI, Spring Security, Spring Data JPA, Hibernate, JSF / PrimeFaces, React / Vite, FastAPI">
-  <br>
-  <img src="assets/toolkit/data-ai.svg" width="410" alt="Data and AI: Oracle, PostgreSQL, Flyway, Redis, JasperReports, Ollama, LLM tool calling, Evals">
-  <img src="assets/toolkit/workflow.svg" width="410" alt="Build and workflow: Maven, Docker, GitHub Actions, GitLab CI, Kubernetes, Linux, Git, IntelliJ IDEA">
+  <img src="assets/toolkit/engineering-toolkit.svg" width="840" alt="Six skill domains: backend, frontend, Python and AI, databases, software engineering, and ongoing research. Full text follows.">
 </div>
 
-<details>
-  <summary><b>View the stack as text</b></summary>
-  <p><b>Languages:</b> Java · SQL · JavaScript · Python · HTML / CSS · Bash</p>
-  <p><b>Frameworks:</b> Spring Boot · Spring AI · Spring Security · Spring Data JPA · Hibernate · JSF / PrimeFaces · React / Vite · FastAPI</p>
-  <p><b>Data &amp; AI:</b> Oracle · PostgreSQL · Flyway · Redis · JasperReports · Ollama · LLM tool calling · Evals</p>
-  <p><b>Build &amp; workflow:</b> Maven · Docker · GitHub Actions · GitLab CI · Kubernetes · Linux · Git · IntelliJ IDEA</p>
-</details>
+**Backend Development:** Java · OOP · Java EE · Spring Boot · JSF · PrimeFaces · Hibernate · Spring Data JPA · RESTful APIs · API Testing · Spring Security · JWT
+
+**Frontend Development:** HTML5 · CSS3 · JavaScript · React.js · Vite · Component-based development · Responsive web design · Frontend–backend integration
+
+**Python & Artificial Intelligence:** Python · Machine Learning · AI fundamentals · ML models · AI-powered applications · Generative AI tools & models · Spring AI · Ollama · Evals
+
+**Database & Data Management:** Oracle · PostgreSQL · SQL · PL/SQL · Database design · Hibernate ORM · Flyway · DBeaver · SQL Developer · Redis · JasperReports
+
+**Software Engineering:** Git · GitLab · Maven · IntelliJ IDEA · VS Code · Postman · Apidog · Software architecture · Clean code · Docker · Kubernetes · CI/CD
+
+**Research & Development (ongoing learning and research):** Machine Learning Engineering · AI Engineering · Internet of Things (IoT) · Assistive Technology · AI integration in software products
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
@@ -122,12 +126,6 @@ to the agent is measured with evals before it ships.
 
 <div align="center">
   <img width="600" src="https://streak-stats.demolab.com/?user=Ayda8&amp;hide_border=false&amp;border=DCCFFF&amp;background=F3EEFF&amp;ring=4F46E5&amp;fire=EC4899&amp;currStreakLabel=4F46E5&amp;sideLabels=334155&amp;dates=64748B&amp;sideNums=1E1B4B&amp;currStreakNum=1E1B4B&amp;stroke=DCCFFF&amp;card_width=600&amp;date_format=M%20j&amp;disable_animations=true" alt="Contribution streak">
-</div>
-
-### 🏆 Trophies
-
-<div align="center">
-  <img width="760" src="https://github-trophies.vercel.app/?username=Ayda8&amp;theme=flat&amp;no-frame=true&amp;no-bg=true&amp;column=4&amp;margin-w=12&amp;margin-h=12" alt="GitHub trophies">
 </div>
 
 ### 📈 Activity
