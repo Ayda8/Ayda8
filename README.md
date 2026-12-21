@@ -2,9 +2,6 @@
   <img src="assets/voice-ribbon.svg" width="1200" alt="Aida Kabiri — Java backends and AI for accessibility. A rose and lilac silk ribbon turns into a sound wave.">
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=4F46E5&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Aida+%E2%80%94+software+engineer.;Building+AI+agents+with+Spring+AI.;Safety+rules+stay+outside+the+model.;Evals+first.+Then+prompts.;Coffee+in.+Clean+architecture+out." alt="Hi, I'm Aida, software engineer. Building AI agents with Spring AI. Safety rules stay outside the model." />
-</div>
 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Ayda8.Ayda8&amp;left_color=%234F46E5&amp;right_color=%230EA5E9&amp;left_text=Profile%20views" alt="Profile views" />
@@ -51,6 +48,13 @@ to the agent is measured with evals before it ships.
 
 ## Selected Engineering Projects
 
+<div align="center">
+  <img src="assets/selected-work.svg" width="840" alt="Featured projects: Inclusive Life, HeaderGuard and Caregiver Agent.">
+</div>
+
+[Voice accessibility](#inclusive-life--voice-accessibility) · [HTTP security](#headerguard--http-security-tooling) · [Safety-first AI](#caregiver-agent--safety-first-ai)
+
+
 ### Inclusive Life · Voice accessibility
 
 <img src="assets/inclusive-life-feature.svg" width="100%" alt="Inclusive Life: record, review and play a local Persian voice prototype.">
@@ -84,6 +88,8 @@ to the agent is measured with evals before it ships.
 **My contribution:** Developing an assistive AI agent with explicit safety boundaries.
 
 **Current result:** Local agent under development; private repository. No clinical effectiveness claim.
+
+## Additional Engineering Projects
 
 ### Amu Pulse · Team project
 
