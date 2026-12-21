@@ -2,9 +2,6 @@
   <img src="assets/voice-ribbon.svg" width="1200" alt="Aida Kabiri — Java backends and AI for accessibility. A rose and lilac silk ribbon turns into a sound wave.">
 </div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=4F46E5&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Aida+%E2%80%94+software+engineer.;Building+AI+agents+with+Spring+AI.;Safety+rules+stay+outside+the+model.;Evals+first.+Then+prompts.;Coffee+in.+Clean+architecture+out." alt="Hi, I'm Aida, software engineer. Building AI agents with Spring AI. Safety rules stay outside the model." />
-</div>
 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Ayda8.Ayda8&amp;left_color=%234F46E5&amp;right_color=%230EA5E9&amp;left_text=Profile%20views" alt="Profile views" />
@@ -15,6 +12,10 @@
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
 ## 👩‍💻 About me
+
+**Software Engineer | Full-Stack Java Developer | AI & Machine Learning Enthusiast**
+
+*Building reliable software, intelligent systems, and accessible technology.*
 
 ```java
 var aida = new Developer(
@@ -38,74 +39,107 @@ decides anything safety-critical.** Those decisions live in plain, tested Java c
 to the agent is measured with evals before it ships.
 
 <div align="center">
-  <img src="assets/identity-terminal.png" width="100%" alt="A pastel terminal running neofetch: ASCII art of a coffee cup tied with a ribbon bow under a heart of steam, next to domain tags Java, AI, Security, Network, DevOps and facts: Software Engineer, full-stack Java, Spring Boot, Spring AI, Spring Security, Linux networking, Docker, Kubernetes, Oracle, PostgreSQL, React. Status: open to freelance projects, collaborations and remote roles.">
+  <img src="assets/identity-terminal-v2.svg" width="100%" alt="Aida Kabiri — Software Engineer and Full-Stack Java Developer. Java, Spring Boot, Java EE, React, JavaScript, JSF, Oracle, SQL, PL/SQL, Python and machine learning. Research: AI engineering, IoT and assistive technology.">
 </div>
 
 > `An LLM may talk. Only tested code decides.`
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
-## 🚀 Projects
+## Selected Engineering Projects
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <img src="assets/inclusive-life-feature.svg" width="512" alt="Inclusive Life. In development. A local Persian voice prototype. The speaker confirms the words before playback. Record, review, play.">
-    </td>
-    <td width="42%" valign="top">
-      <h3>🛡️ <a href="https://github.com/Ayda8/headerguard">headerguard</a></h3>
-      <p>Grades any website's HTTP security (HSTS, CSP, cookies, TLS, certificate expiry, CORS) from A to F, with the exact fix for every finding. Its CORS probe catches the classic "any site can read your users' data" misconfiguration. Runs as a CLI, a non-root Docker image, or a GitHub Action that blocks insecure deploys. Zero runtime dependencies, 49 tests.</p>
-      <p><code>Java 21</code> <code>java.net.http</code> <code>TLS</code> <code>Docker</code> <code>GitHub Actions</code> <code>JUnit 5</code></p>
-      <a href="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml"><img src="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml/badge.svg" alt="headerguard CI status"></a><br>
-      <a href="https://github.com/Ayda8/headerguard#readme"><b>View code &amp; CLI output ↗</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💊 Caregiver Agent</h3>
-      <p>An LLM agent that manages medication schedules and alerts caregivers. Runs fully local with Ollama and keeps working without internet. Safety rules in a deterministic rule engine, guarded by ArchUnit; evals before prompts.</p>
-      <p><code>Java 21</code> <code>Spring Boot 3.5</code> <code>Spring AI</code> <code>Ollama</code> <code>Flyway</code></p>
-      <img src="https://img.shields.io/badge/status-in%20progress%20%C2%B7%20private-F59E0B?style=flat-square&labelColor=64748B&color=F59E0B" alt="In progress, private repository">
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/stupidprogrammer4/amu-pulse">Amu Pulse</a></h3>
-      <p>Precious-metals price tracking with AI-scored market signals, built as a team. I built the identity module (JWT refresh tokens stored as SHA-256 hashes, login audit log) and the news crawler.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Dishka</code> <code>PostgreSQL</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 University Management System</h3>
-      <p>Enrollment with capacity and timetable-conflict checks, batch enrollment, weighted-GPA transcripts as PDFs, role-based access. Built in a structured mentorship program.</p>
-      <p><code>Spring Boot</code> <code>JSF / PrimeFaces</code> <code>Oracle</code> <code>JasperReports</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖼️ Lumina</h3>
-      <p>An art gallery web app, made as a gift for a painter in my family.</p>
-      <p><code>Spring Boot</code> <code>PostgreSQL</code> <code>JWT</code> <code>React / Vite</code> <code>Docker</code></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/selected-work.svg" width="840" alt="Featured projects: Inclusive Life, HeaderGuard and Caregiver Agent.">
+</div>
+
+[Voice accessibility](#inclusive-life--voice-accessibility) · [HTTP security](#headerguard--http-security-tooling) · [Safety-first AI](#caregiver-agent--safety-first-ai)
+
+
+### Inclusive Life · Voice accessibility
+
+<img src="assets/inclusive-life-feature.svg" width="100%" alt="Inclusive Life: record, review and play a local Persian voice prototype.">
+
+**Problem:** Speech accessibility tools should help people be understood without taking control away from them.
+
+**Approach:** A local Persian voice prototype with an explicit speaker confirmation step before playback.
+
+**My contribution:** Developing the accessibility-focused voice prototype.
+
+**Current result:** Record, review and play workflow; in development.
+
+### [HeaderGuard](https://github.com/Ayda8/headerguard) · HTTP security tooling
+
+**Problem:** Developers need actionable feedback on insecure HTTP configurations before deployment.
+
+**Architecture:** Java 21 CLI using the standard HTTP client; checks HSTS, CSP, cookies, TLS, certificate expiry and CORS. Available as a non-root Docker image and GitHub Action.
+
+**My contribution:** Public Java security tooling with remediation guidance and automated checks.
+
+**Evidence:** A–F grading, zero runtime dependencies and 49 tests (as documented in the existing profile). [Source and CLI examples](https://github.com/Ayda8/headerguard#readme).
+
+<img src="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml/badge.svg" alt="HeaderGuard CI status">
+
+### Caregiver Agent · Safety-first AI
+
+**Problem:** Medication schedules and caregiver notifications require reliable decisions, including when internet access is unavailable.
+
+**Architecture:** Java 21, Spring Boot 3.5, Spring AI, Ollama and Flyway. Deterministic safety rules are separated from model behavior, with ArchUnit checks and evals.
+
+**My contribution:** Developing an assistive AI agent with explicit safety boundaries.
+
+**Current result:** Local agent under development; private repository. No clinical effectiveness claim.
+
+## Additional Engineering Projects
+
+### Amu Pulse · Team project
+
+**Problem:** Precious-metals price tracking and AI-scored market signals.
+
+**Architecture:** Python, FastAPI, Dishka and PostgreSQL.
+
+**My contribution:** Identity module, hashed JWT refresh-token storage, login audit logging and news crawler.
+
+**Evidence:** Implemented identity and news ingestion components, as described in my existing portfolio. [Project repository](https://github.com/stupidprogrammer4/amu-pulse).
+
+### University Management System
+
+**Problem:** Enrollment, timetable conflicts, capacity constraints and academic reporting.
+
+**Architecture:** Spring Boot, JSF / PrimeFaces, Oracle and JasperReports.
+
+**My contribution:** Development in a structured mentorship program.
+
+**Evidence:** Capacity and conflict checks, batch enrollment, weighted-GPA PDF transcripts and role-based access.
+
+### Lumina · Art gallery
+
+**Problem:** A web gallery for a painter in my family.
+
+**Architecture:** Spring Boot, PostgreSQL, JWT, React / Vite and Docker.
+
+**My contribution:** Built the gallery as a personal project.
+
+**Current result:** Art gallery web application.
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
-## 🧰 Tech stack
+## Engineering Toolkit
 
 <div align="center">
-  <img src="assets/toolkit/languages.svg" width="410" alt="Languages: Java, SQL, JavaScript, Python, HTML / CSS, Bash">
-  <img src="assets/toolkit/frameworks.svg" width="410" alt="Frameworks: Spring Boot, Spring AI, Spring Security, Spring Data JPA, Hibernate, JSF / PrimeFaces, React / Vite, FastAPI">
-  <br>
-  <img src="assets/toolkit/data-ai.svg" width="410" alt="Data and AI: Oracle, PostgreSQL, Flyway, Redis, JasperReports, Ollama, LLM tool calling, Evals">
-  <img src="assets/toolkit/workflow.svg" width="410" alt="Build and workflow: Maven, Docker, GitHub Actions, GitLab CI, Kubernetes, Linux, Git, IntelliJ IDEA">
+  <img src="assets/toolkit/engineering-toolkit.svg" width="840" alt="Six skill domains: backend, frontend, Python and AI, databases, software engineering, and ongoing research. Full text follows.">
 </div>
 
-<details>
-  <summary><b>View the stack as text</b></summary>
-  <p><b>Languages:</b> Java · SQL · JavaScript · Python · HTML / CSS · Bash</p>
-  <p><b>Frameworks:</b> Spring Boot · Spring AI · Spring Security · Spring Data JPA · Hibernate · JSF / PrimeFaces · React / Vite · FastAPI</p>
-  <p><b>Data &amp; AI:</b> Oracle · PostgreSQL · Flyway · Redis · JasperReports · Ollama · LLM tool calling · Evals</p>
-  <p><b>Build &amp; workflow:</b> Maven · Docker · GitHub Actions · GitLab CI · Kubernetes · Linux · Git · IntelliJ IDEA</p>
-</details>
+**Backend Development:** Java · OOP · Java EE · Spring Boot · JSF · PrimeFaces · Hibernate · Spring Data JPA · RESTful APIs · API Testing · Spring Security · JWT
+
+**Frontend Development:** HTML5 · CSS3 · JavaScript · React.js · Vite · Component-based development · Responsive web design · Frontend–backend integration
+
+**Python & Artificial Intelligence:** Python · Machine Learning · AI fundamentals · ML models · AI-powered applications · Generative AI tools & models · Spring AI · Ollama · Evals
+
+**Database & Data Management:** Oracle · PostgreSQL · SQL · PL/SQL · Database design · Hibernate ORM · Flyway · DBeaver · SQL Developer · Redis · JasperReports
+
+**Software Engineering:** Git · GitLab · Maven · IntelliJ IDEA · VS Code · Postman · Apidog · Software architecture · Clean code · Docker · Kubernetes · CI/CD
+
+**Research & Development (ongoing learning and research):** Machine Learning Engineering · AI Engineering · Internet of Things (IoT) · Assistive Technology · AI integration in software products
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
@@ -122,12 +156,6 @@ to the agent is measured with evals before it ships.
 
 <div align="center">
   <img width="600" src="https://streak-stats.demolab.com/?user=Ayda8&amp;hide_border=false&amp;border=DCCFFF&amp;background=F3EEFF&amp;ring=4F46E5&amp;fire=EC4899&amp;currStreakLabel=4F46E5&amp;sideLabels=334155&amp;dates=64748B&amp;sideNums=1E1B4B&amp;currStreakNum=1E1B4B&amp;stroke=DCCFFF&amp;card_width=600&amp;date_format=M%20j&amp;disable_animations=true" alt="Contribution streak">
-</div>
-
-### 🏆 Trophies
-
-<div align="center">
-  <img width="760" src="https://github-trophies.vercel.app/?username=Ayda8&amp;theme=flat&amp;no-frame=true&amp;no-bg=true&amp;column=4&amp;margin-w=12&amp;margin-h=12" alt="GitHub trophies">
 </div>
 
 ### 📈 Activity
