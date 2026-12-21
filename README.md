@@ -49,47 +49,71 @@ to the agent is measured with evals before it ships.
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
-## 🚀 Projects
+## Selected Engineering Projects
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <img src="assets/inclusive-life-feature.svg" width="512" alt="Inclusive Life. In development. A local Persian voice prototype. The speaker confirms the words before playback. Record, review, play.">
-    </td>
-    <td width="42%" valign="top">
-      <h3>🛡️ <a href="https://github.com/Ayda8/headerguard">headerguard</a></h3>
-      <p>Grades any website's HTTP security (HSTS, CSP, cookies, TLS, certificate expiry, CORS) from A to F, with the exact fix for every finding. Its CORS probe catches the classic "any site can read your users' data" misconfiguration. Runs as a CLI, a non-root Docker image, or a GitHub Action that blocks insecure deploys. Zero runtime dependencies, 49 tests.</p>
-      <p><code>Java 21</code> <code>java.net.http</code> <code>TLS</code> <code>Docker</code> <code>GitHub Actions</code> <code>JUnit 5</code></p>
-      <a href="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml"><img src="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml/badge.svg" alt="headerguard CI status"></a><br>
-      <a href="https://github.com/Ayda8/headerguard#readme"><b>View code &amp; CLI output ↗</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💊 Caregiver Agent</h3>
-      <p>An LLM agent that manages medication schedules and alerts caregivers. Runs fully local with Ollama and keeps working without internet. Safety rules in a deterministic rule engine, guarded by ArchUnit; evals before prompts.</p>
-      <p><code>Java 21</code> <code>Spring Boot 3.5</code> <code>Spring AI</code> <code>Ollama</code> <code>Flyway</code></p>
-      <img src="https://img.shields.io/badge/status-in%20progress%20%C2%B7%20private-F59E0B?style=flat-square&labelColor=64748B&color=F59E0B" alt="In progress, private repository">
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/stupidprogrammer4/amu-pulse">Amu Pulse</a></h3>
-      <p>Precious-metals price tracking with AI-scored market signals, built as a team. I built the identity module (JWT refresh tokens stored as SHA-256 hashes, login audit log) and the news crawler.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Dishka</code> <code>PostgreSQL</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 University Management System</h3>
-      <p>Enrollment with capacity and timetable-conflict checks, batch enrollment, weighted-GPA transcripts as PDFs, role-based access. Built in a structured mentorship program.</p>
-      <p><code>Spring Boot</code> <code>JSF / PrimeFaces</code> <code>Oracle</code> <code>JasperReports</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖼️ Lumina</h3>
-      <p>An art gallery web app, made as a gift for a painter in my family.</p>
-      <p><code>Spring Boot</code> <code>PostgreSQL</code> <code>JWT</code> <code>React / Vite</code> <code>Docker</code></p>
-    </td>
-  </tr>
-</table>
+### Inclusive Life · Voice accessibility
+
+<img src="assets/inclusive-life-feature.svg" width="100%" alt="Inclusive Life: record, review and play a local Persian voice prototype.">
+
+**Problem:** Speech accessibility tools should help people be understood without taking control away from them.
+
+**Approach:** A local Persian voice prototype with an explicit speaker confirmation step before playback.
+
+**My contribution:** Developing the accessibility-focused voice prototype.
+
+**Current result:** Record, review and play workflow; in development.
+
+### [HeaderGuard](https://github.com/Ayda8/headerguard) · HTTP security tooling
+
+**Problem:** Developers need actionable feedback on insecure HTTP configurations before deployment.
+
+**Architecture:** Java 21 CLI using the standard HTTP client; checks HSTS, CSP, cookies, TLS, certificate expiry and CORS. Available as a non-root Docker image and GitHub Action.
+
+**My contribution:** Public Java security tooling with remediation guidance and automated checks.
+
+**Evidence:** A–F grading, zero runtime dependencies and 49 tests (as documented in the existing profile). [Source and CLI examples](https://github.com/Ayda8/headerguard#readme).
+
+<img src="https://github.com/Ayda8/headerguard/actions/workflows/ci.yml/badge.svg" alt="HeaderGuard CI status">
+
+### Caregiver Agent · Safety-first AI
+
+**Problem:** Medication schedules and caregiver notifications require reliable decisions, including when internet access is unavailable.
+
+**Architecture:** Java 21, Spring Boot 3.5, Spring AI, Ollama and Flyway. Deterministic safety rules are separated from model behavior, with ArchUnit checks and evals.
+
+**My contribution:** Developing an assistive AI agent with explicit safety boundaries.
+
+**Current result:** Local agent under development; private repository. No clinical effectiveness claim.
+
+### Amu Pulse · Team project
+
+**Problem:** Precious-metals price tracking and AI-scored market signals.
+
+**Architecture:** Python, FastAPI, Dishka and PostgreSQL.
+
+**My contribution:** Identity module, hashed JWT refresh-token storage, login audit logging and news crawler.
+
+**Evidence:** Implemented identity and news ingestion components, as described in my existing portfolio. [Project repository](https://github.com/stupidprogrammer4/amu-pulse).
+
+### University Management System
+
+**Problem:** Enrollment, timetable conflicts, capacity constraints and academic reporting.
+
+**Architecture:** Spring Boot, JSF / PrimeFaces, Oracle and JasperReports.
+
+**My contribution:** Development in a structured mentorship program.
+
+**Evidence:** Capacity and conflict checks, batch enrollment, weighted-GPA PDF transcripts and role-based access.
+
+### Lumina · Art gallery
+
+**Problem:** A web gallery for a painter in my family.
+
+**Architecture:** Spring Boot, PostgreSQL, JWT, React / Vite and Docker.
+
+**My contribution:** Built the gallery as a personal project.
+
+**Current result:** Art gallery web application.
 
 <img src="assets/voice-ribbon-divider.svg" width="100%" alt="" />
 
